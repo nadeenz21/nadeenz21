@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I’m Nadeen Zidan 👋
 
-<!--
-**nadeenz21/nadeenz21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an Electrical Engineering graduate interested in **computer vision**, **robotics**.
 
-Here are some ideas to get you started:
+I’m interested in using computer vision to understand images, extract useful information, and turn it into real-world actions, such as controlling robots.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have completed projects in **camera-based distance estimation** and **sea ice segmentation from SAR images**. I am currently improving my skills in **OpenCV** and **data analytics**.
+
+## 🔭 Currently working on
+
+- Improving my OpenCV skills  
+- Learning data analytics  
+- Exploring computer vision applications in robotics and other fields  
+
+## 🛠️ Tools
+
+- Python  
+- OpenCV  
+- Webots  
+
+## 🌱 Learning
+
+- Computer vision  
+- Data analytics  
+- Robotics applications  
+
+## 📫 Contact
+
+- Email: [nadeenzidan21@gmail.com]  
+- LinkedIn:[https://www.linkedin.com/public-profile/settings/]  
+- Discord: [nadeen002]  
+
+Open to learning opportunities and collaborative projects in computer vision, robotics, and data analytics.
