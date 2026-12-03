@@ -26,9 +26,9 @@ I have completed projects in **camera-based distance estimation** and **sea ice 
 
 ## 📫 Contact
 
-- Email: [nadeenzidan21@gmail.com]  
-- LinkedIn:[www.linkedin.com/in/
-nadeen-zidan-913n]  
-- Discord: [nadeen002]  
+- Email: nadeenzidan21@gmail.com  
+- LinkedIn:www.linkedin.com/in/
+nadeen-zidan-913n  
+- Discord: nadeen002  
 
 Open to learning opportunities and collaborative projects in computer vision, robotics, and data analytics.
